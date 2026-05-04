@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Resume Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <header class="chat-header">
+      <div class="bot-avatar">
+        <div class="bot-icon">🤖</div>
+      </div>
+      <div class="bot-info">
+        <h1>AI Resume Assistant</h1>
+        <p>Your personal career coach powered by AI</p>
+      </div>
+    </header>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="message bot-message">
+        <div class="message-avatar">
+          <div class="bot-icon-small">🤖</div>
+        </div>
+        <div class="message-content">
+          <h3>👋 Welcome to your AI Resume Assistant!</h3>
+          <p>I'm here to help you optimize your career with AI-powered resume analysis and personalized guidance.</p>
+          <p><strong>What I can do for you:</strong></p>
+          <ul>
+            <li>📊 <strong>Analyze</strong> your resume against job descriptions</li>
+            <li>📝 <strong>Generate</strong> tailored resume templates</li>
+            <li>💡 <strong>Provide</strong> expert career tips and advice</li>
+            <li>🎯 <strong>Help</strong> with interview preparation</li>
+          </ul>
+          <p>How can I assist you today?</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="chat-input-area">
+      <div class="input-container">
+        <textarea id="messageInput" placeholder="Ask me anything about resumes, paste a job description, or upload your CV..." rows="1"></textarea>
+        <div class="input-actions">
+          <label for="fileInput" class="file-upload-btn" title="Upload CV (PDF, DOC, DOCX, TXT)">
+            📎
+          </label>
+          <input type="file" id="fileInput" accept=".pdf,.doc,.docx,.txt" style="display: none;" />
+          <button id="sendButton" class="send-btn">Send</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
